@@ -1,0 +1,20 @@
+================================================================================================================================================================
+RENTAL DETAILS REPORT
+================================================================================================================================================================
+RID   | Customer   | Vehicle  | Driver       | Start/Return         | Hrs/Days | Dist     | Pickup               | Drop                 | Amount     | Rating | Status    
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+1     | Alice C... | Toyot... | Self         | 2026-03-27 to 2026-03-28 | 1        | -        | -                    | -                    | Rs.4000    | 0      | COMPLETED 
+2     | Alice C... | Honda... | John Driver  | 27/03 23:09 to 27/03 23:30 | 1        | 25.0     | Park                 | mall                 | Rs.475     | 4      | COMPLETED 
+3     | Alice C... | Royal... | Self         | 2026-03-31 to Active | 1        | -        | -                    | -                    | Rs.1900    | 0      | ACTIVE    
+4     | Alice C... | Yamah... | John Driver  | 31/03 14:08 to 31/03 14:15 | 1        | 20.0     | Park                 | Mall                 | Rs.400     | 5      | COMPLETED 
+5     | Alice C... | Marut... | Sarah Driver | Not started to Not ended | 0        | 0.0      | Temple               | Theatre              | Rs.0       | 0      | CANCELLED 
+6     | Priya      | Honda... | Self         | 2026-03-31 to Active | 1        | -        | -                    | -                    | Rs.3000    | 0      | ACTIVE    
+7     | Bob Cus... | Marut... | Self         | 2026-03-31 to Active | 2        | -        | -                    | -                    | Rs.4500    | 0      | ACTIVE    
+8     | Bob Cus... | Yamah... | Mike Driver  | Not started to Not ended | 0        | 0.0      | Beach                | Temple               | Rs.50      | 0      | CANCELLED 
+9     | Alice C... | Toyot... | Self         | 2026-04-04 to Active | 1        | -        | -                    | -                    | Rs.4900    | 0      | ACTIVE    
+10    | Alice C... | Yamah... | Mike Driver  | 04/04 14:50 to Not ended | 0        | 0.0      | Temple               | Park                 | Rs.0       | 0      | ONGOING   
+11    | Alice C... | Yamah... | John Driver  | 04/04 14:57 to 04/04 14:57 | 1        | 15.0     | Temple               | Park                 | Rs.325     | 5      | COMPLETED 
+12    | Alice C... | Yamah... | Sarah Driver | 06/04 13:40 to 06/04 13:40 | 1        | 15.0     | Bus stand            | Park                 | Rs.325     | 0      | COMPLETED 
+================================================================================================================================================================
+Generated on: 2026-04-07 14:19
+================================================================================================================================================================
